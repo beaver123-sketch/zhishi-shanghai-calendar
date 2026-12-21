@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T05:37:13+08:00",
+  "checkedAt": "2026-12-21T13:41:03+08:00",
   "items": [
     {
       "id": "05088acc9ba5acf0",
@@ -8,6 +8,86 @@
       "url": "https://whlyj.sh.gov.cn/bmxx/20261218/4c5e3ca8cf754217a744ab06f2b12740.html",
       "publishedAt": "2026-12-18",
       "publisher": "上海市文化和旅游局 · 便民信息",
+      "verification": "官方资讯线索，日期与场次待核实"
+    },
+    {
+      "id": "22d586e81f1212c1",
+      "title": "上海市群众艺术馆闭馆公告",
+      "url": "https://whlyj.sh.gov.cn/yshd/20261217/8db4c2f77e424c4c9618ea627e4dd619.html",
+      "publishedAt": "2026-12-17",
+      "publisher": "上海市文化和旅游局 · 艺术活动",
+      "verification": "官方资讯线索，日期与场次待核实"
+    },
+    {
+      "id": "1a298e2c3894fb3d",
+      "title": "上海市民艺术大展首次走进商圈，660件美术、书法、摄影作品亮相",
+      "url": "https://whlyj.sh.gov.cn/yshd/20261217/a64ce950dc8e4a958e22a8612f4aa73b.html",
+      "publishedAt": "2026-12-17",
+      "publisher": "上海市文化和旅游局 · 艺术活动",
+      "verification": "官方资讯线索，日期与场次待核实"
+    },
+    {
+      "id": "3567e05a840457ea",
+      "title": "70余种书籍设计作品亮相！来中国近现代新闻出版博物馆看新展",
+      "url": "https://whlyj.sh.gov.cn/gqfc/20261216/15c5529765c147cf847347e9c592cf7b.html",
+      "publishedAt": "2026-12-16",
+      "publisher": "上海市文化和旅游局 · 各区风采",
+      "verification": "官方资讯线索，日期与场次待核实"
+    },
+    {
+      "id": "b27cf57f7523a7ce",
+      "title": "庆祝中比建交55周年，比利时艺术家昆•范梅赫伦“共同的栖居”展览亮相上海美术馆",
+      "url": "https://whlyj.sh.gov.cn/yshd/20261215/275174668b5449fca26ea8ca7c0f95fa.html",
+      "publishedAt": "2026-12-15",
+      "publisher": "上海市文化和旅游局 · 艺术活动",
+      "verification": "官方资讯线索，日期与场次待核实"
+    },
+    {
+      "id": "7478b1805166f2f5",
+      "title": "让幸福流淌在每一处日常！徐汇为城区文化发展出实招",
+      "url": "https://whlyj.sh.gov.cn/gqfc/20261215/9281d095fd6e487e8c3afcf501f55aa0.html",
+      "publishedAt": "2026-12-15",
+      "publisher": "上海市文化和旅游局 · 各区风采",
+      "verification": "官方资讯线索，日期与场次待核实"
+    },
+    {
+      "id": "b9a69af50d17c3bf",
+      "title": "三千年美洲文明“入驻”社区文化中心，上博巡展赋能15分钟生活圈",
+      "url": "https://whlyj.sh.gov.cn/gqfc/20261213/3a6dbc0531c74339b7e7a772b1377d7f.html",
+      "publishedAt": "2026-12-13",
+      "publisher": "上海市文化和旅游局 · 各区风采",
+      "verification": "官方资讯线索，日期与场次待核实"
+    },
+    {
+      "id": "680b4505b3bb529f",
+      "title": "艺术满馆、镜照千年、乐惠市民！浦东岁末年初文化展演接连上新",
+      "url": "https://whlyj.sh.gov.cn/gqfc/20261213/5b3d2616845e4976b08455e2c9425a56.html",
+      "publishedAt": "2026-12-13",
+      "publisher": "上海市文化和旅游局 · 各区风采",
+      "verification": "官方资讯线索，日期与场次待核实"
+    },
+    {
+      "id": "d9e74695a66c66d1",
+      "title": "土布不土！罗泾人把日子挑成了花",
+      "url": "https://whlyj.sh.gov.cn/gqfc/20261211/97c580c185c1491ebee35edbd4f79e31.html",
+      "publishedAt": "2026-12-11",
+      "publisher": "上海市文化和旅游局 · 各区风采",
+      "verification": "官方资讯线索，日期与场次待核实"
+    },
+    {
+      "id": "ba84733c4136eb7d",
+      "title": "2026上海市家庭音乐大赛总决赛暨颁奖典礼圆满举办",
+      "url": "https://whlyj.sh.gov.cn/yshd/20261211/84d1f0d6f81a4377abda266cd1524732.html",
+      "publishedAt": "2026-12-11",
+      "publisher": "上海市文化和旅游局 · 艺术活动",
+      "verification": "官方资讯线索，日期与场次待核实"
+    },
+    {
+      "id": "2fe210b5ff13f5b9",
+      "title": "“文华、五个一”双料得主舞剧《五星出东方》启幕上海大零号湾贺岁演出季",
+      "url": "https://whlyj.sh.gov.cn/gqfc/20261211/baee7075486d44af93607d9a5060b47e.html",
+      "publishedAt": "2026-12-11",
+      "publisher": "上海市文化和旅游局 · 各区风采",
       "verification": "官方资讯线索，日期与场次待核实"
     },
     {
@@ -35,10 +115,26 @@
       "verification": "官方资讯线索，日期与场次待核实"
     },
     {
+      "id": "705b86ef77e0abd9",
+      "title": "法国国宝来沪！塞弗尔宫廷瓷艺大展对公众开放",
+      "url": "https://whlyj.sh.gov.cn/gqfc/20261210/5176e9013b9c40d2bdee343503dd8082.html",
+      "publishedAt": "2026-12-10",
+      "publisher": "上海市文化和旅游局 · 各区风采",
+      "verification": "官方资讯线索，日期与场次待核实"
+    },
+    {
       "id": "286559d1eebd6981",
       "title": "上海藏着一个盲盒艺术社区",
       "url": "https://whlyj.sh.gov.cn/gqfc/20261210/7b2659ca9dee45b2828ec7d54bacc601.html",
       "publishedAt": "2026-12-10",
+      "publisher": "上海市文化和旅游局 · 各区风采",
+      "verification": "官方资讯线索，日期与场次待核实"
+    },
+    {
+      "id": "de3cc28fc43edac1",
+      "title": "秋冬漫游崇明，这条不绕路的治愈路线值得收藏打卡！",
+      "url": "https://whlyj.sh.gov.cn/gqfc/20261209/1847dbc08f634979bd1bd46b1b927b54.html",
+      "publishedAt": "2026-12-09",
       "publisher": "上海市文化和旅游局 · 各区风采",
       "verification": "官方资讯线索，日期与场次待核实"
     },
@@ -56,6 +152,14 @@
       "url": "https://whlyj.sh.gov.cn/yshd/20261208/c3e855958cc24bdbb60f3cf8c7905b15.html",
       "publishedAt": "2026-12-08",
       "publisher": "上海市文化和旅游局 · 艺术活动",
+      "verification": "官方资讯线索，日期与场次待核实"
+    },
+    {
+      "id": "9f369302ca403fd3",
+      "title": "花剑世界杯开赛，宋韵击剑灯会点亮广富林文化遗址",
+      "url": "https://whlyj.sh.gov.cn/gqfc/20261208/679a3e8192f2416793ba0bb508da9577.html",
+      "publishedAt": "2026-12-08",
+      "publisher": "上海市文化和旅游局 · 各区风采",
       "verification": "官方资讯线索，日期与场次待核实"
     },
     {
@@ -94,6 +198,14 @@
       "id": "cd087afd8466f331",
       "title": "夜校课程总量居全市第一，徐汇推动公共文化服务走出场馆、走进日常",
       "url": "https://whlyj.sh.gov.cn/gqfc/20261203/5eee773b5417420fa7cad0d5ffcc7445.html",
+      "publishedAt": "2026-12-03",
+      "publisher": "上海市文化和旅游局 · 各区风采",
+      "verification": "官方资讯线索，日期与场次待核实"
+    },
+    {
+      "id": "a4a556d6faebc4b1",
+      "title": "余德耀美术馆推新展，以针线织物串联当代艺术与上海纺织历史",
+      "url": "https://whlyj.sh.gov.cn/gqfc/20261203/3de9ea2362b74714b6990e3de595f23d.html",
       "publishedAt": "2026-12-03",
       "publisher": "上海市文化和旅游局 · 各区风采",
       "verification": "官方资讯线索，日期与场次待核实"
@@ -688,78 +800,6 @@
       "url": "https://whlyj.sh.gov.cn/yshd/20260929/7be8bddff3494d1bad1d5493564e54fd.html",
       "publishedAt": "2026-09-29",
       "publisher": "上海市文化和旅游局 · 艺术活动",
-      "verification": "官方资讯线索，日期与场次待核实"
-    },
-    {
-      "id": "8978f9939d27e5ea",
-      "title": "一笼国潮，鹤舞南翔！2026年南翔国潮大会开幕｜上海旅游节",
-      "url": "https://whlyj.sh.gov.cn/gqfc/20260929/81ec7fa50cb844c081e5dce83860581a.html",
-      "publishedAt": "2026-09-29",
-      "publisher": "上海市文化和旅游局 · 各区风采",
-      "verification": "官方资讯线索，日期与场次待核实"
-    },
-    {
-      "id": "195a7a3f258a90fa",
-      "title": "“最江南”2026青浦文化旅游节开幕，邀你赴一场江南秋约｜上海旅游节",
-      "url": "https://whlyj.sh.gov.cn/gqfc/20260929/61451ac4ebd64e53afd5ee6dfde855f0.html",
-      "publishedAt": "2026-09-29",
-      "publisher": "上海市文化和旅游局 · 各区风采",
-      "verification": "官方资讯线索，日期与场次待核实"
-    },
-    {
-      "id": "ee7b4ffd52543a4c",
-      "title": "多元艺术流派同台绽放，上海东方艺术中心“巨星系列”金秋来袭",
-      "url": "https://whlyj.sh.gov.cn/gqfc/20260928/5422da150fe4413ead5706a4db13d16e.html",
-      "publishedAt": "2026-09-28",
-      "publisher": "上海市文化和旅游局 · 各区风采",
-      "verification": "官方资讯线索，日期与场次待核实"
-    },
-    {
-      "id": "ec09ca0a857598e9",
-      "title": "云间剧院2026-2027演出季登场，六大板块31个项目好戏连台",
-      "url": "https://whlyj.sh.gov.cn/gqfc/20260928/b4bcdae39145409d838de5cea8292767.html",
-      "publishedAt": "2026-09-28",
-      "publisher": "上海市文化和旅游局 · 各区风采",
-      "verification": "官方资讯线索，日期与场次待核实"
-    },
-    {
-      "id": "e168bccb46eb2324",
-      "title": "2026中秋国庆旅游消费提示",
-      "url": "https://whlyj.sh.gov.cn/cysc/20260925/bc3a94cd0e9148a8bbeea8efb99caaa1.html",
-      "publishedAt": "2026-09-25",
-      "publisher": "上海市文化和旅游局 · 便民信息",
-      "verification": "官方资讯线索，日期与场次待核实"
-    },
-    {
-      "id": "34d0ab2eb10d3f4e",
-      "title": "中秋国庆，走进流光溢彩的上海音乐厅",
-      "url": "https://whlyj.sh.gov.cn/yshd/20260925/6ecf31597b7844c6b2c577fffd000282.html",
-      "publishedAt": "2026-09-25",
-      "publisher": "上海市文化和旅游局 · 艺术活动",
-      "verification": "官方资讯线索，日期与场次待核实"
-    },
-    {
-      "id": "a0aa7fe9f4065081",
-      "title": "中秋奇妙夜！来这里，赏月、看展、逛市集",
-      "url": "https://whlyj.sh.gov.cn/yshd/20260924/09b72f38e1d4457ba4ee35b51a9d348d.html",
-      "publishedAt": "2026-09-24",
-      "publisher": "上海市文化和旅游局 · 艺术活动",
-      "verification": "官方资讯线索，日期与场次待核实"
-    },
-    {
-      "id": "86aeac6ff026e34f",
-      "title": "月满中秋，艺满申城！小长假里舞台演出与户外惠民活动交相辉映",
-      "url": "https://whlyj.sh.gov.cn/yshd/20260924/57973d2cf57f46c286527566e0693a19.html",
-      "publishedAt": "2026-09-24",
-      "publisher": "上海市文化和旅游局 · 艺术活动",
-      "verification": "官方资讯线索，日期与场次待核实"
-    },
-    {
-      "id": "7658a482fa83165a",
-      "title": "文化和旅游部中秋、国庆假期出游提示",
-      "url": "https://whlyj.sh.gov.cn/wlyw/20260923/79732f14866446a3af6e1ef96f69f77e.html",
-      "publishedAt": "2026-09-23",
-      "publisher": "上海市文化和旅游局 · 文旅要闻",
       "verification": "官方资讯线索，日期与场次待核实"
     }
   ]
