@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-22T08:36:26+08:00",
+  "checkedAt": "2026-12-22T22:01:18+08:00",
   "status": "success",
   "source": "https://www.shcstheatre.com/program/programlist_easy.aspx",
   "events": [
@@ -91,6 +91,22 @@
       "location": "上海文化广场 · 主剧场",
       "start": "2027-03-12",
       "end": "2027-03-13",
+      "time": "具体场次请以场馆官方排期为准",
+      "area": "黄浦区",
+      "note": "由剧院公开节目列表自动提取；演出变动、票务请以官方为准。",
+      "source": "https://www.shcstheatre.com/program/programlist_easy.aspx",
+      "icon": "♫",
+      "outdoor": false,
+      "review": "场馆官方排期自动同步 · 出行前复核",
+      "autoSource": "上海文化广场官方节目列表"
+    },
+    {
+      "id": "theatre_b6186bc81fcee3c2",
+      "title": "舞剧《楼台会》",
+      "kind": "舞剧",
+      "location": "上海文化广场 · 主剧场",
+      "start": "2027-03-19",
+      "end": "2027-03-20",
       "time": "具体场次请以场馆官方排期为准",
       "area": "黄浦区",
       "note": "由剧院公开节目列表自动提取；演出变动、票务请以官方为准。",
